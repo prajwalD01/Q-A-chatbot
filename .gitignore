@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+env/
+venv/
+.venv/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editor/IDE
+.vscode/
+*.code-workspace
+
+# Builds / distributions
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+
+# OS
+.DS_Store
+Thumbs.db
